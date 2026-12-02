@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "album",
                 version: "2.7",
-                author: "MahMUD",
+                author: "DANIEL PARK",
                 countDown: 10,
                 role: 0,
                 category: "media",
