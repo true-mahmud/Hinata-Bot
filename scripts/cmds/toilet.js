@@ -10,7 +10,7 @@ const mahmud = async () => {
 module.exports = {
         config: {
                 name: "toilet",
-                version: "2.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,
